@@ -1,0 +1,85 @@
+🍎 Food Quality Classification
+
+Fresh vs Spoiled Food Detection Using Deep Learning
+
+📌 Project Overview
+
+This project focuses on classifying food images into two categories:
+
+* Fresh
+* Spoiled
+
+Deep Learning and Transfer Learning techniques are used to train and evaluate multiple Convolutional Neural Network (CNN) architectures.
+
+🎯 Objectives
+
+* Classify food images as Fresh or Spoiled.
+* Apply and compare different pre-trained CNN models.
+* Evaluate model performance using Test Accuracy and other evaluation metrics.
+* Identify the best-performing model.
+
+🧠 Models Used
+
+The following models were evaluated:
+
+1. MobileNetV2
+2. ResNet18
+3. EfficientNet-B0
+
+📊 Model Performance
+
+Model	Test Accuracy
+MobileNetV2	83.00%
+ResNet18	34.60%
+EfficientNet-B0	57.97%
+
+Best-performing model: MobileNetV2 (83.00%)
+
+📈 Results & Visualization
+
+The project includes:
+
+* Model performance comparison.
+* Per-class performance analysis.
+* Confusion matrices.
+* Actual vs Predicted visualizations.
+
+🛠️ Technologies & Tools
+
+* Python
+* Google Colab
+* Deep Learning
+* Convolutional Neural Networks (CNN)
+* Transfer Learning
+* NumPy
+* Matplotlib
+
+📁 Project Structure
+
+Food-Quality-Classification/
+│
+├── graduation_project_training.ipynb
+├── README.md
+├── requirements.txt
+└── images/
+    └── model_comparison.png
+
+🚀 How to Run
+
+1. Clone this repository.
+2. Open the Jupyter Notebook using Google Colab or Jupyter Notebook.
+3. Install the required dependencies.
+4. Provide the dataset in the expected directory.
+5. Run the notebook cells to reproduce the experiments.
+
+📝 Conclusion
+
+Based on the experimental results, MobileNetV2 achieved the highest test accuracy among the three evaluated models, with an accuracy of 83.00%.
+
+This project demonstrates the application of Deep Learning and Transfer Learning in food quality classification.
+
+⸻
+
+Project Type: Graduation Project
+Task: Binary Image Classification
+Classes: Fresh / Spoiled
